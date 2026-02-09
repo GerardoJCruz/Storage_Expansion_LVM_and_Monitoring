@@ -37,6 +37,7 @@ Scripts:
 	/usr/local/sbin/
 - Script name:
 	monitor_storage.sh
+
 Cron:
 - File:
 	/etc/cron.d/sentinel-storage-monitor
