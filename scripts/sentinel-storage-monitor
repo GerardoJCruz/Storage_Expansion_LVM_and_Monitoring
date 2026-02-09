@@ -1,0 +1,3 @@
+# Check Disk usage every 5 minutes for the cloud sentinel project.
+*/5 * * * * root /usr/local/bin/monitor_storage.sh
+

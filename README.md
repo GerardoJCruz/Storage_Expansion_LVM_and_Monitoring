@@ -36,8 +36,7 @@ Scripts:
 - Directory:
 	/usr/local/sbin/
 - Script name:
-	check_disk_usage_sentinel.sh
+	monitor_storage.sh
 Cron:
 - File:
 	/etc/cron.d/sentinel-storage-monitor
-
