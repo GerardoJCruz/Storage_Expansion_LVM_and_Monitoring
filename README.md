@@ -41,3 +41,7 @@ Scripts:
 Cron:
 - File:
 	/etc/cron.d/sentinel-storage-monitor
+
+## Project Diagram:
+
+![Project_Diagram](/images_and_topology/project_diagram.png)
